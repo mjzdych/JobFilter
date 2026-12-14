@@ -30,3 +30,10 @@ python fetch_jobs.py
 - [ ] LLM classification for better Dutch/experience detection
 - [ ] Web dashboard (Streamlit or FastAPI)
 - [ ] Deploy on AWS free tier
+
+
+pip install -r requirements.txt
+
+python -m venv jobfilter_venv
+source jobfilter_venv/bin/activate
+pip install requests beautifulsoup4

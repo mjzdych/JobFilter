@@ -1,4 +1,6 @@
 import requests
+import json
+from bs4 import BeautifulSoup
 
 # response for greenhouse
 # response = requests.get("https://boards-api.greenhouse.io/v1/boards/adyen/jobs")
@@ -26,25 +28,30 @@ import requests
 #     print(f"  {j['title']} — {j['location']['name']}")
 
 
-GREENHOUSE_SLUGS = [
-    "adyen", "optiverus", "imc", "finom", "vinteden", "speechify",
-    "planetlabs", "nebius", "sytac", "teampicnic", "reddit", "dept",
-    "schubergphilis", "hsogroupbv", "workwize", "suitsupply",
-     "bird", "databricks", "stripe", "figma", "cloudflare",
-    "elastic", "gitlab", "grafanalabs", "cognite", "rubrik",
-    "celonis", "dataiku", "collibra", "contentful", "remotecom", "lyft", "pinterest", "twilio",
-    "okta", "mongodb"
-]
-slugs = []
-for slug in GREENHOUSE_SLUGS:
-    r = requests.get(f"https://boards-api.greenhouse.io/v1/boards/{slug}/jobs")
-    if r.status_code == 200:
-        jobs = r.json().get("jobs", [])
-        nl = [j for j in jobs if "netherlands" in j["location"]["name"].lower() 
-              or "amsterdam" in j["location"]["name"].lower()]
-        if len(nl) != 0:
-            print(f"{slug}: {len(jobs)} total, {len(nl)} NL")
-            slugs.append(slug)
-    else:
-        print(f"{slug}: failed")
-print(slugs)
+# GREENHOUSE_SLUGS = [
+#     "adyen", "optiverus", "imc", "finom", "vinteden", "speechify",
+#     "planetlabs", "nebius", "sytac", "teampicnic", "reddit", "dept",
+#     "schubergphilis", "hsogroupbv", "workwize", "suitsupply",
+#      "bird", "databricks", "stripe", "figma", "cloudflare",
+#     "elastic", "gitlab", "grafanalabs", "cognite", "rubrik",
+#     "celonis", "dataiku", "collibra", "contentful", "remotecom", "lyft", "pinterest", "twilio",
+#     "okta", "mongodb"
+# ]
+# slugs = []
+# for slug in GREENHOUSE_SLUGS:
+#     r = requests.get(f"https://boards-api.greenhouse.io/v1/boards/{slug}/jobs")
+#     if r.status_code == 200:
+#         jobs = r.json().get("jobs", [])
+#         nl = [j for j in jobs if "netherlands" in j["location"]["name"].lower() 
+#               or "amsterdam" in j["location"]["name"].lower()]
+#         if len(nl) != 0:
+#             print(f"{slug}: {len(jobs)} total, {len(nl)} NL")
+#             slugs.append(slug)
+#     else:
+#         print(f"{slug}: failed")
+# print(slugs)
+
+
+from bs4 import BeautifulSoup
+test = "<p><strong>This is Adyen</strong></p>"
+print(BeautifulSoup(test, "html.parser").get_text())
