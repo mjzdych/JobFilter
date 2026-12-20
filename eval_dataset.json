@@ -1,0 +1,232 @@
+[
+  {
+    "title": "Account Manager",
+    "company": "Adyen",
+    "expected": {
+      "dutch_required": true,
+      "seniority": "mid",
+      "is_ai_ml": false,
+      "years_experience": 2
+    }
+  },
+  {
+    "title": "Research Infrastructure Engineer",
+    "company": "Optiver",
+    "expected": {
+      "dutch_required": false,
+      "seniority": "mid",
+      "is_ai_ml": false,
+      "years_experience": null
+    }
+  },
+  {
+    "title": "C++ Software Engineer, Early Careers",
+    "company": "IMC",
+    "expected": {
+      "dutch_required": false,
+      "seniority": "mid",
+      "is_ai_ml": false,
+      "years_experience": 2
+    }
+  },
+  {
+    "title": "Deep Learning Research Intern - Summer 2027 - Amsterdam",
+    "company": "IMC",
+    "expected": {
+      "dutch_required": false,
+      "seniority": "intern",
+      "is_ai_ml": true,
+      "years_experience": null
+    }
+  },
+  {
+    "title": "Graduate Software Engineer (2027)",
+    "company": "IMC",
+    "expected": {
+      "dutch_required": false,
+      "seniority": "junior",
+      "is_ai_ml": false,
+      "years_experience": 0
+    }
+  },
+  {
+    "title": "Machine Learning Engineer",
+    "company": "IMC",
+    "expected": {
+      "dutch_required": false,
+      "seniority": "mid",
+      "is_ai_ml": true,
+      "years_experience": 3
+    }
+  },
+  {
+    "title": "Data Scientist, Trust & Safety",
+    "company": "Vinted",
+    "expected": {
+      "dutch_required": false,
+      "seniority": "mid",
+      "is_ai_ml": true,
+      "years_experience": null
+    }
+  },
+  {
+    "title": "Tech Lead, Android Core Product - Amsterdam, Netherlands",
+    "company": "Speechify",
+    "expected": {
+      "dutch_required": false,
+      "seniority": "senior",
+      "is_ai_ml": false,
+      "years_experience": 5
+    }
+  },
+  {
+    "title": "Legal Operations Administrator",
+    "company": "Nebius",
+    "expected": {
+      "dutch_required": false,
+      "seniority": "mid",
+      "is_ai_ml": false,
+      "years_experience": 3
+    }
+  },
+  {
+    "title": "Site Reliability Engineer (SRE) - Early Talent",
+    "company": "Nebius",
+    "expected": {
+      "dutch_required": false,
+      "seniority": "intern",
+      "is_ai_ml": false,
+      "years_experience": 0
+    }
+  },
+  {
+    "title": "AI Software Engineer (Agentic Workflows)",
+    "company": "Sytac",
+    "expected": {
+      "dutch_required": false,
+      "seniority": "mid",
+      "is_ai_ml": true,
+      "years_experience": null
+    }
+  },
+  {
+    "title": "Category Manager - Fruits & Vegetables (F&V)",
+    "company": "Picnic",
+    "expected": {
+      "dutch_required": false,
+      "seniority": "junior",
+      "is_ai_ml": false,
+      "years_experience": 1
+    }
+  },
+  {
+    "title": "Continuous Improvement and Value Stream Operations Manager (Automated Site)",
+    "company": "Picnic",
+    "expected": {
+      "dutch_required": true,
+      "seniority": "senior",
+      "is_ai_ml": false,
+      "years_experience": 5
+    }
+  },
+  {
+    "title": "Design Coordinator",
+    "company": "Picnic",
+    "expected": {
+      "dutch_required": false,
+      "seniority": "mid",
+      "is_ai_ml": false,
+      "years_experience": 2
+    }
+  },
+  {
+    "title": "Digital PR & Organic Growth Specialist",
+    "company": "Picnic",
+    "expected": {
+      "dutch_required": true,
+      "seniority": "mid",
+      "is_ai_ml": false,
+      "years_experience": 3
+    }
+  },
+  {
+    "title": "Intern Research & Digital Strategy",
+    "company": "DEPT®",
+    "expected": {
+      "dutch_required": true,
+      "seniority": "intern",
+      "is_ai_ml": false,
+      "years_experience": 0
+    }
+  },
+  {
+    "title": "Forward Deployed Engineer (Client-Facing) | Amsterdam",
+    "company": "Workwize",
+    "expected": {
+      "dutch_required": false,
+      "seniority": "mid",
+      "is_ai_ml": false,
+      "years_experience": 4
+    }
+  },
+  {
+    "title": "AI Engineer",
+    "company": "Suitsupply",
+    "expected": {
+      "dutch_required": false,
+      "seniority": "senior",
+      "is_ai_ml": true,
+      "years_experience": 5
+    }
+  },
+  {
+    "title": "Product Manager, New Grad (2027) - Amsterdam",
+    "company": "Databricks",
+    "expected": {
+      "dutch_required": false,
+      "seniority": "junior",
+      "is_ai_ml": false,
+      "years_experience": 0
+    }
+  },
+  {
+    "title": "Senior Data & AI Consultant",
+    "company": "Celonis",
+    "expected": {
+      "dutch_required": false,
+      "seniority": "senior",
+      "is_ai_ml": false,
+      "years_experience": 4
+    }
+  },
+  {
+    "title": "Junior Functioneel Consultant CRM",
+    "company": "HSO Group B.V.",
+    "expected": {
+      "dutch_required": true,
+      "seniority": "junior",
+      "is_ai_ml": false,
+      "years_experience": 1
+    }
+  },
+  {
+    "title": "AI Platform Engineer",
+    "company": "HSO Group B.V.",
+    "expected": {
+      "dutch_required": true,
+      "seniority": "senior",
+      "is_ai_ml": true,
+      "years_experience": 5
+    }
+  },
+  {
+    "title": "Junior Product Manager – IT Fulfillment",
+    "company": "Suitsupply",
+    "expected": {
+      "dutch_required": false,
+      "seniority": "mid",
+      "is_ai_ml": false,
+      "years_experience": 2
+    }
+  }
+]
